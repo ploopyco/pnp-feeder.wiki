@@ -2,7 +2,9 @@
 
 In this section, you'll go over how to build a set of pick-and-place feeders from the official Ploopy Pick-And-Place Feeder kit.
 
-Instructions are written for a single feeder and a single base plate. If you want to build more, just repeat the instructions.
+Instructions are written for a single feeder. If you want to build more, just repeat the instructions.
+
+If you're looking to assemble the Base Plate from the official Ploopy kit, see [[Ploopy Pick And Place Base Plate Kit Assembly]].
 
 Let's do it.
 
@@ -106,3 +108,5 @@ The feeder should advance by one tooth every time you press the advance lever al
 Congrats, you finished building the Ploopy Pick-And-Place Feeder!
 
 It's done! Love it, use it, but don't you dare abuse it!
+
+If you're looking to assemble the Base Plate from the official Ploopy kit, see [[Ploopy Pick And Place Base Plate Kit Assembly]].
