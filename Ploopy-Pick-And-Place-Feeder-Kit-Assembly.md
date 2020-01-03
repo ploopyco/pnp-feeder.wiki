@@ -32,6 +32,10 @@ Let's do it.
 - Loctite, low or medium strength
 
 # Step 4: Glue the Tape Peeling Tongue into the Feeder Body
+![](https://lh3.googleusercontent.com/algfPkT52CAZCQHUxa6sSsPhyO_hwORT3mBIkhJqeHeQkhihyw4Lkk5wqDGyI_ZdfHtoR-G5nMrE30KW5P2ihZu5G1wIzUE22e1nofbPV14B8a2jIsu_FpX3Su1wJNPoESUjcuka9FNhxDndQjtw2JvM4jQLnkIj_ze0Z49uIIVl9X6GnKPKTnapSAR1oG8BBitL-vg07zo6mzA7daa7wmhkJAEtFf-a3opUc1RlryBadC81hJldq489JK45ffBN6jwH-NZJmW7axdgsRzvSiyZeADOwcOXFt0r3yHaKwsplylEYTKq2pAKkPuGXAksR4lRfg1wACaRK1V5DML7ZcADrUQxEtF5KRzLo-UJhzYPTF3ASvCArYsrwmxvKoOVQJSRZK__I97mzR623Ji9djLjWeWZ312NsotTFVSS7VMgi9sd1rSg6XE5PF47vLRC77GHBHMcBss7yb_6Bdx4OEUdfQ4xfIwq_gwXwHcxzjYCbQ-RkTdoWSJ98-zzwp2ZDQs5TtM6DjBNM-JZnGFrn7zWiBpV9ZLmMb3q7OXIU9ViZCa0YUj_ks8k9abzBlKCIy3GmHAKd16g8rtzuNmuEj4pALazbVjAysiwCBxsMWvFJx0TnxbOE3BDNponEIsKsfw0zZkmzlG3KMjxnmn9BB3hVNZDRv3TZG8vyO7N3dS18v1QV4LfujNC29ESI98mn9oc2RR1q9a8nJhFe5Hx2TZ5aHHoSL3fPbMUBuOeNjn2eeVNF=w1471-h828-no)
+
+In the picture, the Tape Peeling Tongue is green, and the Feeder Body is white.
+
 If you're using our kit, or you've printed your own parts in PLA (like we recommend), **wait 20 minutes for the glue to set.** Contrary to conventional wisdom, super glue does ***not*** set quickly on PLA!
 
 # Step 5: Press the bearing into the Feeder Body
@@ -101,7 +105,9 @@ Press the spring into the depressions on the Tape Advance Lever and Feeder Body 
 The feeder should advance by one tooth every time you press the advance lever all the way down. It should also make two very satisfying clicks.
 
 # Step 14: Put magnets into Base Plate
-**TODO pic of base plate**
+![](https://lh3.googleusercontent.com/YeH3VFwWXWj0zXClKsNrh63w7OG8JKgou4kJd0eD0s_i-SQ3Mzt0rRuWXm-glUyPtwVmSBmA07J390KK204b1t_yh5YTs5swr86so6_fwRI6aPc8OXFn6Msj1FGj2sU08FG_ihQXZip2qzdgH3GHFAo4Fjv7mKQoj_nq0cXyzBO8dv6jGCrFckzWjDjwyFSP943OTiMOI6XFQM-6c5MP3_WCkwlbsWKILtTaNINrwe3fuov7Z2grqqoSNb-5rcRBaW6yLhU7J_w_WktpbiBZdmDDSoUTXSh1BVkwbxcXsh4ppB-vseoYpPQj-qZjJCDUoiceMYbLYw0hjllcHpXrVphSpSlcQUgPqj0MF4WAD6OX5n74jJhUIguPMtp57yYp2MV7m_bujH9QgMed7Lo4eBxzczb-PUmhY4UYrZCY5Xt4YXzDhIdVQnem70DIf4gJA_-A0oW5DKlNHucEK0Ogmb_RF0JEqC8oiQ5Ag7QkIVPuzlnOa1X0-QRCruxJHSpIF8dUZTo3jOpMncGs91xdlR5aVTaLwhKWfAVWqSQdfUS1VWE465nlrcHrepL9MlAAk5H4e72TO9339N1CpxDHk-ECL4K86cvphg3H93Li7c5VcYu7shtw2O-6LR4xT5tv7190Jr787EARosnENBkyvi28EF_dKL2pxgrBsoqX96CpvgaeycdLOtJqpBNYgeKcoxsnx_ppfUz6p3SJeyXo5jR-rU5f5QsstGXVyqRxm2SpmA4y=w1471-h828-no)
+
+The picture shows a base plate that has been installed in our pick-and-place machine; the base plate is green.
 
 **THIS IS A VERY EASY STEP TO MESS UP, SO PAY CLOSE ATTENTION!**
 
