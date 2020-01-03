@@ -4,4 +4,4 @@ Bought a kit and itching to get it built? --> Get started by going to [[Ploopy P
 
 Looking to purchase a kit with everything you need to build Ploopy Pick-And-Place Feeders? --> [Check out the Ploopy store.](https://www.ploopy.co/s/shop)
 
-Building Ploopy Pick-And-Place Feeders from scratch? --> Get started by going to [[1. Introduction]].
+Building Ploopy Pick-And-Place Feeders from scratch? --> Get started by going to [[Preamble]].
