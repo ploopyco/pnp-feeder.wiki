@@ -6,4 +6,6 @@
 
 [[Appendix A: 3D-printed parts]]
 
+[[Appendix B: How is it used?]]
+
 [[GNU Free Documentation License]]
