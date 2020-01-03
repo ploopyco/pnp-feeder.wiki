@@ -20,6 +20,8 @@ By the end, you'll know the various tools required, and what components are nece
 
 If you're not sure how to print your own parts, **we sell them**! See [[Appendix A: 3D-printed parts]] for more information on how to buy them from us. There are also a few tips if you want to make your own.
 
+**NOTE**: There are two Feeder Body files: one is for plastic tapes, and one is for paper tapes. There are minor differences between them, but try to use the right one for the tape being used. It'll make quite a difference in operation.
+
 ## Step 3: Gather the hardware
 - 1x 1" x 7/32" x 0.020" compression spring
 - 6x M3x12mm Phillips-head screws
