@@ -1,10 +1,8 @@
 ![](https://lh3.googleusercontent.com/k04E6Qn-I9pIDMbYrz3ORbmPdEPfGQ4X8rhyfJ4bEJ1PfiX1lFMVR5-nmkpA49QmotSUikPm4WnMZCRit7dDLEd96D1wgMgwQ_5HTx8p09W2_4iTJ4WEHFt1d4snfBnyJQ5H2kwPCfN8V4c_E2R5FLiyr0-fFdpTVghsfxGTzV-zbMcZ3MyhHJZx83QQbxNCtdwHkV9YjjZfgbNdnBAxg1sg2d6lX2iQpqMxLxgbsT8BckPvXwPJUKhXK4McwjLDCtYD1ZJheaIzatW0syi7MWztpASH9foREBlw-gdadoswwhp8diqsG_YRUPocalz6h8NdKz_3Yew5hkhmCpFH4dvFTrZkBFm1XyLewBCJms44EcVjiAxUQyzQ3FG3orzrXz3ifs3iicYbe8Gahvat1JqBaX83tXOd1DDObvnXUy63jlcAHQklHY3WtwFzE6bKrTR1iZxc_pNFs90iEJrrubnzIcO4LmKxtWNTvWVriElHbPuqBkY8vcJC7xLJ9eurC4Id49FrkD3h8Ws_BrJaHC5N1-jDKUfOb3s9Tnk8xP5qfcIqZeEPmzLIJi-GOyQ-oC8FkIWNfeXay3ZaOCf28iU7BwPmvApIHqIpYQfUPDVukRLpM01YXnsNnQhHP9RuoSQOi9BavmZBNkiwqrj1Aq7LntT94j7VdZPlhRCbttIgCMoGr3Gkm3fl44XdE7cBOc_KqugvImHkfUeHcnt9jxiAuV6c5Lmpx_LaviO85H-ZEEs=w1471-h828-no)
 
-In this section, you'll go over how to build a set of pick-and-place feeders from the official Ploopy Pick-And-Place Feeder kit.
+In this section, you'll go over how to build a set of pick-and-place feeders and base plates from the official Ploopy Pick-And-Place Feeder kit.
 
-Instructions are written for a single feeder. If you want to build more, just repeat the instructions.
-
-If you're looking to assemble the Base Plate from the official Ploopy kit, see [[Ploopy Pick And Place Base Plate Kit Assembly]].
+Instructions are written for a single feeder and a single base plate. If you want to build more, just repeat the instructions.
 
 Let's do it.
 
@@ -16,6 +14,7 @@ Let's do it.
 - 1x Tape Advance Lever
 - 1x Feeder Top
 - 1x Tape Peeling Tongue
+- 1x Base Plate
 
 Just so you know, we sell kits with all of the stuff you'll need to build feeders, including 3D-printed parts and hardware. Check it out! **TODO include link**
 
@@ -25,9 +24,11 @@ Just so you know, we sell kits with all of the stuff you'll need to build feeder
 - 6x M3 nuts
 - 1x M3 washer
 - 1x 6700 bearing (15mm x 10mm x 4mm)
-- 4x 6mm dia. x 2mm magnets (axially magnetized)
+- 24x 6mm dia. x 2mm magnets (axially magnetized)
 
 Check your local hardware store or preferred online vendor for these parts, as they're fairly common and easy to find.
+
+4 magnets are for a single feeder; 20 magnets are for a single base plate. One base plate can accommodate 5 feeders, so if you're populating all five slots on the base plate, you'll need a total of 40 magnets.
 
 # Step 3: Get the tools
 - A Phillips head screwdriver
@@ -47,13 +48,13 @@ This can take quite a bit of force, so try your best to keep everything in one p
 
 **THIS IS A VERY EASY STEP TO MESS UP, SO PAY CLOSE ATTENTION!**
 
-These magnets will be used to snap the feeder onto a magnetic base. In order for that to work, all of the magnets on the base have to be in one direction, and all of the magnets on the feeder have to be in the other direction.
+These magnets will be used to snap the feeder onto the Base Plate, which uses magnets. In order for that to work, all of the magnets on the Base Plate have to be in one direction, and all of the magnets on the Feeder Body have to be in the other direction.
 
-SO! First, make sure that all of the magnets are in the same direction. Don't press them in yet.
+SO! First, make sure that all four of the magnets in front of you are in the same direction. Don't press them in yet.
 
-Second, ensure that the direction is correct so that they'll snap into the feeder base. (If you haven't assembled a feeder base yet, make sure that they match your other feeders. If this is the first feeder you're making, just make sure that all of the magnets are oriented the same way so that they all attract and repel the same way.)
+Second, ensure that the orientation of the magnets is correct such that they'll be accepted by the magnets in the Base Plate. (If you haven't assembled a Base Plate yet, make sure that the four magnets in front of you match your other feeders. If this is the first feeder you're making, just make sure that all of the magnets are oriented the same way so that they all attract and repel the same way.)
 
-Once you have made sure (and made sure a second time!), press the magnets into the base. This can take some force, so try your best not to break everything.
+Once you have made sure (and made sure a second time!), press the magnets into the Feeder Body. This can take some force, so try your best not to break everything.
 
 # Step 7: Press the Tape Advance Wheel onto the bearing
 ![](https://lh3.googleusercontent.com/41qVGu6HGVJsbdtfX5A-NmqrrVOkknWY9Ad2W_0oCiFijjjuU2nCincYdmgxx4QGGIxjySS7QLM8kqU7TghjP_4o5QTNj0gDuiBqz6NwHVHyGZ-zVT70B_w7qrbLY-xj4gDeiOtaLiB1vihxDx9ztk5rtxtsnMYmYIFMsohqoBcFbNU1aXid2kjOAQ3HHqPIe_gLhix879BqMx6ZPoUS8M7ttPzijadbK3TX0K6UDdOS9HjDhRCtKzgQsAV2J2YTnL1oolduKBPpGPC8DtdSMO-BlDB-do9tp24qZcUMlpGy4gpaTosbhBWgWqCrLWlVBe5GH_tLGX4GriCAmGrrX42S9u0pTw7pgsdp1iMPSvaYA5-QyDLjwyRFiUu9LglVzrxDGMPrZ4ro46C2uU3G_RylGK3SJOTlZyg4ZtUXa_jhvtEFPHKEd4Wkm__b67Z0zhVZJbDHEV-Ky7_fkceqyMujLyKmhcfLYdDAkTAO3LU92yXSUnhU4obrrgwKjE5Blg13culdTBPtv-JGTe6A6eUGswLVhQQMVfVFHD4Ukhckos3ZadjzeFECiHWyzjXyGQq43eXOGvvXD8bHy9IEEUIoTBXMV0WutwgJODHjib3mF5KZPTadBzT4siEvs4bzWH8VXhlmAuJEf1Vk2J_tVin73FRX1nXVKIip5_ygBKL4q-xCX8BkUmI-j7tUGD-xROU5LVBLJ-xyx00D3Ap1_kBCO-0NoaWw9H6CTYeQR50mDiU=s828-no)
@@ -100,12 +101,23 @@ To do this:
 
 Press the spring into the depressions on the Tape Advance Lever and Feeder Body to ensure it stays in place.
 
-## Step 13: Verify that the feeder is working correctly
+# Step 13: Verify that the feeder is working correctly
 The feeder should advance by one tooth every time you press the advance lever all the way down. It should also make two very satisfying clicks.
 
-## Step 14: All done!
-Congrats, you finished building the Ploopy Pick-And-Place Feeder!
+# Step 14: Put magnets into Base Plate
+**TODO pic of base plate**
+
+**THIS IS A VERY EASY STEP TO MESS UP, SO PAY CLOSE ATTENTION!**
+
+These magnets will be used to snap feeders into the base. In order for that to work, all of the magnets on the base have to be in one direction, and all of the magnets on the feeders have to be in the other direction.
+
+SO! First, make sure that all of the magnets are in the same direction. Don't press them in yet.
+
+Second, ensure that the direction is correct so that feeders can snap in. (If you haven't assembled a feeder yet, make sure that they match your other base plates. If this is the first base plate you're making, just make sure that all of the magnets are oriented the same way so that they all attract and repel the same way.)
+
+Once you have made sure (and made sure a second time!), press the magnets into the base. This can take some force, so try your best not to break everything.
+
+# Step 15: All done!
+Congrats, you finished building a Ploopy Pick-And-Place Feeder and Base Plate!
 
 It's done! Love it, use it, but don't you dare abuse it!
-
-If you're looking to assemble the Base Plate from the official Ploopy kit, see [[Ploopy Pick And Place Base Plate Kit Assembly]].
