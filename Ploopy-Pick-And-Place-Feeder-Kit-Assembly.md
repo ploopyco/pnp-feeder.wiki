@@ -16,17 +16,13 @@ Let's do it.
 - 1x Tape Peeling Tongue
 - 1x Base Plate
 
-Just so you know, we sell kits with all of the stuff you'll need to build feeders, including 3D-printed parts and hardware. Check it out! **TODO include link**
-
 # Step 2: Gather the hardware
-- 1x 1" x 7/32" x 0.020" compression spring
-- 6x M3x12mm flat-head screws
-- 6x M3 nuts
-- 1x M3 washer
-- 1x 6700 bearing (15mm x 10mm x 4mm)
-- 24x 6mm dia. x 2mm magnets (axially magnetized)
-
-Check your local hardware store or preferred online vendor for these parts, as they're fairly common and easy to find.
+- 1x compression spring
+- 6x Phillips-head screws
+- 6x nuts
+- 1x washer
+- 1x 6700 bearing
+- 24x magnets
 
 4 magnets are for a single feeder; 20 magnets are for a single base plate. One base plate can accommodate 5 feeders, so if you're populating all five slots on the base plate, you'll need a total of 40 magnets.
 
@@ -63,7 +59,7 @@ Press it down until the top of the Tape Advance Wheel sits just below the level 
 
 ![](https://lh3.googleusercontent.com/FNPZv4idFcbHl_q0dgCD_GZmTevyQxOy6SOTFexBIIazS2TN8lh7R1zolygwV7moCL6vbC9uhBOPZ1xO-ht6Ty86N4G0V5Qfyl2wg3rvfqYAbjWZWHKIuq5nHjGys1u9EluyyqJIOIhDQHFaHD7Cc3IB20H46SSejEiVPtEOeVhPCXRjl43tEhB2i-YZPM1iICWAKuhaHIvESpYviLhDgXXja2g-zmrMM63YreHqCQTYrC8Cd-w0Rbyx3ayalPWI21YU--IefID1OeA17PVnbQgJxQ5U-RUccN379fNBNrJ_EM-38DWDR4KJHNAIr6drL3BplRkLoG0AA2wpBh8PBKG-hiAijrmmUxzbK4RLgAC3k7uAr4pGiqFyiE7REPz9SQVOUK1yc-sfptNUTD-AEVJdBFJLX6wVyU6rQIuoWmrXqSRKGRPE59eRkrhrG5_s1PJNuqRNeYs-QoUhxJCpIRqYxjj7vVo2L-ewNpPtwl-BbEgFxoZBL0Bca8SasHmsGa-007cuecnUQKrjMMmIzY_d2nyDoDWI7q_VUJlHaoAMwkRM6TMw0_t1zqjdU2s9vx-ugbeFMYQlG5khtVlLLfFP90kXmadt13JLG1PooMQGECs5miEK4R1ooZVUasctRLE9QZwQB7GAdgkm7J9rg1GeWxCn555d7HfbSl0Vn5ZdxRiWjyAn9l_aGZUEvdx2YB0zSN1bEBWhxnd3KdjHCsEiMgun0ZIitEwaj-iFja88w9g=w1471-h828-no)
 
-# Step 8: Press the 6 M3 nuts into the back of the Feeder Body
+# Step 8: Press the 6 nuts into the back of the Feeder Body
 ![](https://lh3.googleusercontent.com/M_x6EMl1Sw-bJRE3dtyUgyPp-RdgNLgAIf40OTCrohyIuA_GhWttLJ7v57ZIK1GKrb8ZQMUVRX2F4H2FuCgLHJY3lKfQCJtxQ_TugtPjO4-gsLvLmzf0DzKmuHvlcswO3T7WWt2jlq_Y3uQfgknJtkAqL16RYhTMVaNIEquYRwoDfvDwiNxbE7iQHdq9mvqstKXE7TqChxtbxmAgCeyj2zRw2BB6WvTLkQ2JeRMI0769a1V6CoqPAbXCZvhr6GoMNqB7H6CtEMthXSjOgBmoKTrbnB3seyIM0CMR3Dsb9CG3u7ThQQdnDCBqCsWqQD7ea3Ame2BWqt2RQfMolkEFYbP3HwCiruNccQuZo97l4PDNUdjoKPH3_HShKTufTFzZlT3qoG2mt8k-W2EIZ9sNdCN91lMibJMBr5ZRZa85SbvSsMNWHcXXtTVNtiv_BNWyzrl_HgMMoX9eE1lTnyztMPvpQ3NywISvkjAU12pHN9LLnV3v0TxfXz8iugadiCpmEUdX9hjalaSx5s80iIw-bAjT07QThUeWAJlCt0AmmXmqNjPpu5v54CgE7S-BDV7CPEKsEswsOFR52letpTMx6FJ4ZkKKMCGr2iOyh1e0CvX_Laq7aqYqkuAIVP9rrbl_NB3T-TYArMBFYj4KqyfnsNtI_so0sSpmtjNndyy_vAlOhEnlN1HWE0eLf2ThswV5-aaHx-a0zQKhjZ5tO4zPGkUMPqJO-xOz2LMJRw8mYRKcnDg=w1471-h828-no)
 
 Take your time! Make sure that the nuts are fully captured by the holes in the Feeder Body. You're a pro. You got this.
@@ -74,25 +70,25 @@ Take your time! Make sure that the nuts are fully captured by the holes in the F
 Gather the following:
 - Tape Advance Lever
 - Feeder Body
-- 1x M3 washer
-- 1x M3 screw
+- 1x washer
+- 1x screw
 - Loctite
 
 # Step 10: Attach the Tape Advance Lever
 ![](https://lh3.googleusercontent.com/9k8IJgHkrda2JqAAeuAqKNsAEYnLdeXSYY5wl9mWqiyXAyzxXy7KjUsrmojxGgpiHlpVpH9YMsW5H5Essey_-cAzBWuHQJTsv65F-UJzUEG3A1mXpUGXf_WLGfPhL1lzsc4tS5sOiquJ1DBmkAOeMXlPXdNly613L8w_Edkr7daonFNWQqxMt3x_39xoemnoSvwNm6tC0b1mCcBFJnEwrCIVQCJgxQdlaDIc154Df9CiOEn1US0x17Aw0fxaJsm2be4JkEcXl69bVbWV2w3UGs7SQ-uwe-T_y7G93N1OmawigG9EUakn1CfrBHzT5MLIirvlIAbBAXKtUHHSVS9mo4KtXB-VmLSJ0X6GwJKgOKm8btos0oMNUlO9qjPu-zUDJm6LZKmi_OMokx5dxyt64YhA35urJEjBED6zBVaabVharhyy5ffkkP4NlS9wLSzkGTVz-v8zD0vlOzJoFSSQ4jjeSQq29gSSW-sQJxT3trc_t3XYesbizw7oM5kb-cJgSbNTYlO2Ud7pASqKs-_jZIOfqQUxqXPofnUiPwg08Qb7ZkR4jhtObkGsELlyXgwsOVVm5rkvUb1-p1HzTZ5CaTR5iHsZQ7FxkPKyKRlusztGnAJ44ZcabPzjcLRPfJqwW0z1z159h1hUFNfUEDnEu0lucHWKG5WsiCPs0dVVCcfshwoaQhrFXYBOt_9nYLVumlhCLmD7NQCUSKMXThH2MS2hNfk7kxvJC5csgpnMU_Ppcf0=s828-no)
 
 To do this:
-- Put the M3 washer on top of the Tape Advance Wheel.
+- Put the washer on top of the Tape Advance Wheel.
 - Put the Tape Advance Lever on top of the washer.
-- Insert the M3 screw and push it in until it touches the M3 nut.
+- Insert the screw and push it in until it touches the nut (which was installed in a previous step).
 - Flip the Feeder Body over and apply a small drop of Loctite to the thread of the nut.
-- Tigthen the M3 screw while moving the Tape Advance Lever back and forth. Keep tightening until you can just ***barely*** feel extra resistance due to the screw tightening.
+- Tigthen the screw while moving the Tape Advance Lever back and forth. Keep tightening until you can just ***barely*** feel extra resistance due to the screw tightening.
 - Put the Feeder Body down and wait 15 minutes. This will allow the Loctite to cure. Don't move the Tape Advance Lever during this time.
 
 # Step 11: Place the Feeder Top onto the Feeder Body
 ![](https://lh3.googleusercontent.com/G03QsbQ3XZ_cnzjZq_ZcArhnUGowThFb9gWXVN569GEKbrLKejSoYd7CvAa4X_XPdYrKM-UVU2CZ5L2Up4zCHwqlbDLL8oV3AI5EEB_pSyuRjIw2UBeDoveBRHQeRp0jvFLUczMuHgdJJb7-wfd_HVn2puW4O0Ker2Ixm07pr0cXSboP-_FSSk3g50bQhPl2ZWDECAUb3HEikd9TKU8qVovylhKqnEgVj7W4Io94nO_j2O94-d3TZd2QKqQbaEcXYQMv38_nVMvz9fDaGI8R_ygqWS2zWZe1vvPIIQCwTXo2jA0-d5Ml__2P3lstKhHABaVip97hIbra8hwwhv-OGv7_S5HTTl1of4Epq2Oks9dsGfmMTMqDmcmJnaeapfKIgV17LtGRCznyz3O76bRfiSeTWUMEmwuheV9nlmAHl-LOz3upX_3xub92IBLdEbdaFvPCOopIl1gZe7eCRl6EPW37ZhiU1dus8X3VL4tY0OaVW4QAqWwME887LIW6ROEF3SwS6-1XoYLL8dewyyb0aNVoVHkuBlTus6mDXpjSaBhDniqZ3si5z2qX3aSCDyAgk0RwObDjm1_A5bauZEASD0pLPDXkzl7VVlxKKoudDsTHnxAfId6AtuvbfB5yx18OaAlgHrHk_JUMVfCWafnkMuVYvPrniS8zvF9lHnAzYaeu1JkhKR4xYPGSv9g_b7DufKyoJc79OfddMEsZsCO8Dm_0qOM7qZH4_WOwIknixnq_5aY=w1471-h828-no)
 
-- Gather the remaining M3 screws.
+- Gather the remaining screws.
 - **IMPORTANT!** Take care to avoid damaging the spring tongue on the Feeder Top, which is small and easily bent during assembly.
 - Place the Feeder Top onto the Feeder Body and screw the two parts together.
 
