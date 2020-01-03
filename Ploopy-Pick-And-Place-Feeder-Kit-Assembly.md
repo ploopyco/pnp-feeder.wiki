@@ -16,7 +16,6 @@ Let's do it.
 - 1x Tape Advance Lever
 - 1x Feeder Top
 - 1x Tape Peeling Tongue
-- 1x Base Plate
 
 Just so you know, we sell kits with all of the stuff you'll need to build feeders, including 3D-printed parts and hardware. Check it out! **TODO include link**
 
