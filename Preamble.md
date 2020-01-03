@@ -32,8 +32,6 @@ Check your local hardware store or preferred online vendor for these parts, as t
 
 4 magnets are for a single feeder; 20 magnets are for a single base plate. One base plate can accommodate 5 feeders, so if you're populating all five slots on the base plate, you'll need a total of 40 magnets.
 
-No surprise, **we sell kits of these**. See [[Appendix B: Hardware]] for how to buy them from us (or how to get them yourself, if you want.)
-
 ## Step 4: A note about sourcing parts
 This guide will assume that you've gotten your components from us. If you've sourced your own, some parts of this guide may not make sense. You'll need to adapt the guide to suit your own components.
 
