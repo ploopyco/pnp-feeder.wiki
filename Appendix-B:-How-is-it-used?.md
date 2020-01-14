@@ -16,4 +16,4 @@ The tape is ejected out of the rear of the feeder. This will require a bit of ad
 
 ## Simple example usage
 
-For a simple example of how the feeder is used during regular operation, check out [this video](https://youtube.com) **TODO: add video**.
+For a simple example of how the feeder is used during regular operation, check out [this video](https://www.youtube.com/watch?v=qa37CS5gLkE).
