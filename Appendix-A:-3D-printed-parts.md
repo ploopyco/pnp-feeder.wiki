@@ -1,5 +1,5 @@
 # Buying 3D-printed parts from us
-Not everyone has access to a 3D-printer. [That's why we sell kits with everything you need to build Ploopy Pick-And-Place Feeders](https://www.ploopy.co/s/shop) **TODO fix this link**. Here's why that's great for you:
+Not everyone has access to a 3D-printer. That's why we sell kits with everything you need to build Ploopy Pick-And-Place [feeders](https://www.ploopy.co/product/pnp-feeder-kit/6) and [base plates](https://www.ploopy.co/product/pnp-base-plate-kit/7). Here's why that's great for you:
 
 - You get all of the 3D-printed parts, guaranteed free of manufacturing defects
 - You won't waste time spending hours tweaking settings
