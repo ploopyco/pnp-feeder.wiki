@@ -24,7 +24,7 @@ If you're not sure how to print your own parts, **we sell them**! See [[Appendix
 
 ## Step 3: Gather the hardware
 - 1x 1" x 7/32" x 0.020" compression spring
-- 6x M3x12mm Phillips-head screws
+- 6x M3x12mm Phillips-head flat-countersunk screws
 - 6x M3 nuts
 - 1x M3 washer
 - 1x 6700 bearing (15mm x 10mm x 4mm)
